@@ -1,15 +1,13 @@
-#Spark Configure
-
-##1.Download Spark
+#Download Spark
 User can download lastest or old version from apache spark official website.
 http://spark.apache.org/downloads.html
 
-##2.Set up defauld Driver Memory
+#Set up defauld Driver Memory
 1. Add or create a file named "spark-defaults.conf" in $SPARK_HOME/conf/.
 1. Add a line "spark.driver.memory                300g"
 1. This conf can avoid generating exception like "java.lang.OutOfMemoryError: unable to create new native thread".
 
-##3.Submit Job to Spark
+#Submit Job to Spark
 1. Master node configure
  * Execute “spark-shell”, “pyspark” in command line.
  * Run a built-in Classification algorithm.
