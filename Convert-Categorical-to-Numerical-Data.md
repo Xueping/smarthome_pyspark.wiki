@@ -3,10 +3,12 @@
  processedData = transformedData.\
         toDF(['temp1', 'temp2','temp3','speed1','speed2','speed3','direction1','direction2','direction3',\
               'mode1','mode2','mode3','weather','speed','direction','mode','temp'])
-```python
+```
 
 #List the names of each categorical feature
-`categoricalFeatures = ['direction1','direction2','direction3','mode1','mode2','mode3']`
+```python
+categoricalFeatures = ['direction1','direction2','direction3','mode1','mode2','mode3']
+```
 
 #Index and Encode
 ```python
