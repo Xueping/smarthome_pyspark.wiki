@@ -1,4 +1,4 @@
- #Generate C Function according to decision tree model   
+#Generate C Function according to decision tree model   
 ```python
 dtModel = DecisionTree.trainClassifier(labeledPoints, numClasses=classNumber, categoricalFeaturesInfo={6:3,7:3,8:3,9:5,10:5,11:5},impurity=impurity, maxDepth=maxDepth, maxBins=maxBins)
         
